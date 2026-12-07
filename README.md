@@ -8,14 +8,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=900&color=00DFD8&center=true&vCenter=true&width=600&lines=%E2%9C%A7+Delhi%2C+India+%F0%9F%93%8D+%E2%9C%A7;%E2%9C%A7+B.Tech+CSE+%40+MAIT+(2024-2028)+%E2%9C%A7;%E2%9C%A7+Open+to+internships+%26+entry-level+roles+%E2%9C%A7" alt="Typing 2" />
 
 <br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=FF0080&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&logo=github&color=7928CA)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?label=Stars&style=for-the-badge&logo=github&color=00DFD8)
-![Repos](https://img.shields.io/badge/Made%20with-💖%20%26%20☕-FFE600?style=for-the-badge&labelColor=222)
-
 </div>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"> Hello World, I'm Naman!
