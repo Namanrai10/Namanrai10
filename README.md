@@ -1,7 +1,7 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF0080,25:7928CA,50:00DFD8,75:00FF87,100:FFE600&height=260&section=header&text=Naman%20Rai&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A8%20MERN%20Developer%20%C2%B7%20AI%2FML%20Explorer%20%C2%B7%20Creative%20Designer%20%E2%9C%A8&descSize=20&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF0080,25:7928CA,50:00DFD8,75:00FF87,100:FFE600&height=260&section=header&text=Naman%&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A8%20MERN%20Developer%20%C2%B7%20AI%2FML%20Explorer%20%C2%B7%20Creative%20Designer%20%E2%9C%A8&descSize=20&descAlignY=60" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=700&color=FF0080&center=true&vCenter=true&width=700&height=50&lines=%F0%9F%9A%80+Full+Stack+Developer+(MERN);%F0%9F%A4%96+Playing+with+Generative+AI+%26+Agents;%F0%9F%A7%8A+Building+3D+Twins+for+Antarctica;%F0%9F%8E%A8+Designer+by+day%2C+Coder+by+night;%F0%9F%8C%88+Turning+ideas+into+real+products" alt="Typing" />
 <br/>
